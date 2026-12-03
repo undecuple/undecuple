@@ -4,7 +4,7 @@ on:
     - cron: "41 * * * *"
   workflow_dispatch:
 permissions:
-  contents: write   # commit status.svg and README.md back to this repository
+  contents: write   # commit status.svg back to this repository
 concurrency:
   group: profile
   cancel-in-progress: false
