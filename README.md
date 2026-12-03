@@ -6,7 +6,7 @@
   <a href="https://ko-fi.com/P5P615QPPM"><img src="https://img.shields.io/badge/Ko--fi-support-ac7f7b?logo=ko-fi&logoColor=white&labelColor=161719&style=flat-square" alt="Ko-fi: support"></a>
 </p>
 
-<p align="center"><a href="https://undecuple.github.io/me/"><img src="status.svg" alt="Status of the public repositories" width="660"></a></p>
+<p align="center"><a href="https://undecuple.github.io/me/"><img src="status.svg" alt="Status of up to 10 public repositories" width="660"></a></p>
 
 <p align="center"><img src="assets/divider.svg" alt="" width="660"></p>
 
