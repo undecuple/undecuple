@@ -1,7 +1,7 @@
 name: profile
 on:
   schedule:
-    - cron: "41 * * * *"
+    - cron: "41 */3 * * *"
   workflow_dispatch:
 permissions:
   contents: write   # commit status.svg back to this repository
@@ -13,12 +13,20 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false   # the token is not on disk while tools/profile.py runs
       - name: Rebuild the card
         # one GET to the status site; refuses (exit 1) when its data is stale or has more than 3 failed API calls, so the last good card stays
         run: python3 tools/profile.py
       - name: Commit when something changed
+        env:
+          GH_TOKEN: ${{ github.token }}   # only this step gets the token
+          REF: ${{ github.ref_name }}
         run: |
           git add status.svg
           if git diff --cached --quiet; then echo "nothing to commit"; exit 0; fi
-          git -c user.name=undecuple -c user.email=125844332+undecuple@users.noreply.github.com commit -q -m "Status update $(date -u +%F)"
-          git push
+          git -c user.name=github-actions[bot] -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -q -m "Status update $(date -u +%F)"
+          auth=$(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)
+          echo "::add-mask::$auth"
+          GIT_CONFIG_COUNT=1 GIT_CONFIG_KEY_0=http.https://github.com/.extraheader GIT_CONFIG_VALUE_0="AUTHORIZATION: basic $auth" \
+            git push origin "HEAD:$REF"
