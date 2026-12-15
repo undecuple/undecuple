@@ -32,5 +32,5 @@
 <h3 align="center">Related projects</h3>
 
 <table align="center">
-<tr><td align="center" valign="top" width="340"><a href="https://github.com/undecuple/jsp-vs-ex"><img src="https://raw.githubusercontent.com/undecuple/jsp-vs-ex/main/assets/banner-2x.png" alt="J-Stars Victory VS-EX" width="330"></a><br><b><a href="https://github.com/undecuple/jsp-vs-ex">J-Stars Victory VS-EX</a></b><br>Fan revival of a PS3 fighter as a PC port. Work in progress.</td><td align="center" valign="top" width="340"><a href="https://github.com/undecuple/project-vekta"><img src="https://raw.githubusercontent.com/undecuple/project-vekta/main/assets/banner.png" alt="Killzone HD" width="330"></a><br><b><a href="https://github.com/undecuple/project-vekta">Killzone HD</a></b><br>PC port of a PS3 shooter by static recompilation. Work in progress.</td></tr>
+<tr><td align="center" valign="top" width="340"><a href="https://github.com/undecuple/project-vekta"><img src="https://raw.githubusercontent.com/undecuple/project-vekta/main/assets/banner.png" alt="Killzone HD" width="330"></a><br><b><a href="https://github.com/undecuple/project-vekta">Killzone HD</a></b><br>PC port of a PS3 shooter by static recompilation. Work in progress.</td></tr>
 </table>
