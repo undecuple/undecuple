@@ -10,6 +10,18 @@
 
 <p align="center"><img src="assets/divider.svg" alt="" width="660"></p>
 
+<h3 align="center">How it fits together</h3>
+
+The next Killzone and Ratchet &amp; Clank ports are built on your PC from your own copy of each game.
+
+- **Loom** provides the shared tools that turn your disc dump into a native Godot port.
+- **Spindle** turns your game data into Blender scenes and Godot-ready models, for modders and artists.
+- **open-net** is a separate server that players can host themselves for rooms, matchmaking and leaderboards.
+
+Still in progress: the Godot ports are not ready to play, Spindle's readers cover only some games, and not every port supports open-net yet.
+
+<p align="center"><img src="assets/divider.svg" alt="" width="660"></p>
+
 <h3 align="center">Ports</h3>
 
 <table align="center">
